@@ -2,7 +2,7 @@ from core.register_model import RegisterItem
 from core.tcp_server import ModbusTcpSlaveService
 
 class SlaveViewModel:
-    def __init__(self, port=1502):
+    def __init__(self, port=502):
         self.service = ModbusTcpSlaveService(port=port)
         self.registers = [RegisterItem(i, f"点位{i}", mode="sine") for i in range(10)]
         self.is_running = False

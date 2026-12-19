@@ -11,7 +11,7 @@ class MainWindow(QMainWindow):
         self.setWindowTitle("Modbus TCP Slave 仿真器")
         self.resize(800, 500)
 
-        self.vm = SlaveViewModel(port=1502)
+        self.vm = SlaveViewModel(port=502)
         self.t = 0.0
 
         central = QWidget()

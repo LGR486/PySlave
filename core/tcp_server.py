@@ -6,7 +6,7 @@ from pymodbus.server.sync import StartTcpServer
 
 
 class ModbusTcpSlaveService:
-    def __init__(self, host="127.0.0.1", port=1502, register_count=100):
+    def __init__(self, host="127.0.0.1", port=502, register_count=100):
         self.host = host
         self.port = port
         self.register_count = register_count
